@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+streamlit>=1.37
+plotly
+pandas
+psutil
+nvidia-ml-py
